@@ -1,0 +1,34 @@
+{
+  "app": {
+    "debug": true,
+    "log_level": "DEBUG"
+  },
+  "data_source": {
+    "type": "csv",
+    "csv": {
+      "path": "data/resumes.csv"
+    }
+  },
+  "ai": {
+    "type": "gigachat",
+    "gigachat": {
+      "credentials": "MDE5ZTAzNGEtYmU3NS03YjBiLWI2YzEtNDhiZWQyMTQ2Y2Y4OjZmMDY5NDJjLTQ1NDUtNDlmNS1iMDg3LThlMzMxYWEyZWFjMg=="
+    },
+    "fallback_to_keyword": true
+  },
+  "frontends": [
+    {
+      "type": "telegram",
+      "enabled": true,
+      "telegram": {
+        "bot_token": "8659450476:AAGS0ey-Jqiyf6miyIlmINWKLNja0-jpZxc",
+        "proxy": "socks5://127.0.0.1:10808"
+      }
+    }
+  ],
+  "search": {
+    "default_threshold": 50,
+    "ai_weight": 0.7,
+    "experience_weight": 0.3
+  }
+}
